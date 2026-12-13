@@ -16,7 +16,7 @@ layout: grid
 </div>
 
 <br>
-<img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/lion_figure.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 
@@ -32,7 +32,7 @@ layout: grid
 </div>
 
 <br>
-<img src="/assets/illustrations/lion_figure.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/scuba.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 
@@ -80,7 +80,7 @@ layout: grid
 </div>
 
 <br>
-<img src="/assets/illustrations/scuba.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/cichlid_shells.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 
@@ -96,7 +96,7 @@ layout: grid
 </div>
 
 <br>
-<img src="/assets/illustrations/cichlid_shells.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 

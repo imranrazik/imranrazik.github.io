@@ -3,7 +3,10 @@ layout: grid
 ---
 # Design
 ---
-Through digital design and illustration, I create figures, diagrams, and graphical abstracts for scientific and public audiences. 
+<p style="text-align: center; font-weight: bold; margin-bottom: 2.5rem;">
+  Through digital design and illustration, I create figures, diagrams, and graphical abstracts for scientific and public audiences
+</p>
+
 <br>
 <img src="/assets/illustrations/lion_figure.png" loading="lazy" decoding="async" style="width:100%">
 <br>
@@ -30,7 +33,9 @@ Through digital design and illustration, I create figures, diagrams, and graphic
 <img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
-Wildlife vector illustrations
+<p style="text-align: center; font-weight: bold; margin-bottom: 2.5rem;">
+  Wildlife vector illustrations
+</p>
 <div class="grid"> 
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/anteater.png" loading="lazy" decoding="async" style="width:100%">

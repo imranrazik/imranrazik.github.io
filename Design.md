@@ -3,7 +3,7 @@ layout: grid
 ---
 # Design
 ---
-<p style="text-align: center; font-weight: bold; margin-bottom: 1rem;">
+<p style="text-align: center; font-weight: bold; margin-bottom: 0.5rem;">
   Through digital design and illustration, I create graphics for scientific and public audiences
 </p>
 <br>
@@ -32,7 +32,7 @@ layout: grid
 <img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
-<p style="text-align: center; font-weight: bold; margin-bottom: 1rem; margin-top: 5rem;">
+<p style="text-align: center; font-weight: bold; margin-bottom: 0.5rem; margin-top: 4rem;">
   Wildlife vector illustrations
 </p>
 <div class="grid"> 

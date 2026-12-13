@@ -8,7 +8,7 @@ layout: grid
     <img src="/assets/illustrations/anteater.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/antelope.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/uroderma.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/turtle.png" loading="lazy" decoding="async" style="width:100%">
@@ -21,7 +21,7 @@ layout: grid
 
 <div class="grid"> 
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/crow.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/antelope.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/elephant.png" loading="lazy" decoding="async" style="width:100%">
@@ -40,7 +40,7 @@ layout: grid
     <img src="/assets/illustrations/giraffe.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/uroderma.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/crow.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/humpback.png" loading="lazy" decoding="async" style="width:80%; display:inline-block;">

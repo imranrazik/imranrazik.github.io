@@ -4,7 +4,7 @@ layout: grid
 # Design
 ---
 <p style="text-align: center; font-weight: bold; margin-bottom: 2.5rem;">
-  Through digital design and illustration, I create figures, diagrams, and graphical abstracts for scientific and public audiences
+  Through digital design and illustration, I create graphics for scientific and public audiences
 </p>
 <br>
 <img src="/assets/illustrations/lion_figure.png" loading="lazy" decoding="async" style="width:100%">

@@ -15,18 +15,8 @@ layout: grid
 <br>
 
 <br>
-<img src="/assets/illustrations/thermals.png" loading="lazy" decoding="async" style="width:100%">
-<br>
-
-
-<br>
 <img src="/assets/illustrations/beach.png" loading="lazy" decoding="async" style="width:100%">
 <br>
-
-<br>
-<img src="/assets/illustrations/cichlid_shells.png" loading="lazy" decoding="async" style="width:100%">
-<br>
-
 
 <br>
 <img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%">
@@ -80,15 +70,6 @@ layout: grid
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/wildebeest.png" loading="lazy" decoding="async" style="width:100%">
-  </div>
-  <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/aracari.png" loading="lazy" decoding="async" style="width:100%">
-  </div>
-  <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/vampire.png"  loading="lazy" decoding="async" style="width:100%">
-  </div>
-  <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/jacobin.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/lion.png" loading="lazy" decoding="async" style="width:100%">

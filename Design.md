@@ -33,15 +33,6 @@ Through digital design and illustration, I create figures, diagrams, and graphic
 Wildlife vector illustrations
 <div class="grid"> 
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/antelope.png" loading="lazy" decoding="async" style="width:100%">
-  </div>
-  <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/elephant.png" loading="lazy" decoding="async" style="width:100%">
-  </div>
-  <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/octopus.png" loading="lazy" decoding="async" style="width:100%">
-  </div>
-  <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/anteater.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
@@ -49,6 +40,15 @@ Wildlife vector illustrations
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/turtle.png" loading="lazy" decoding="async" style="width:100%">
+  </div>
+  <div class="gallery" style="text-align:center;">
+    <img src="/assets/illustrations/antelope.png" loading="lazy" decoding="async" style="width:100%">
+  </div>
+  <div class="gallery" style="text-align:center;">
+    <img src="/assets/illustrations/elephant.png" loading="lazy" decoding="async" style="width:100%">
+  </div>
+  <div class="gallery" style="text-align:center;">
+    <img src="/assets/illustrations/octopus.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/giraffe.png" loading="lazy" decoding="async" style="width:100%">

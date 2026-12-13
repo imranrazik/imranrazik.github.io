@@ -11,8 +11,15 @@ layout: grid
     <img src="/assets/illustrations/antelope.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/baboon.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/turtle.png" loading="lazy" decoding="async" style="width:100%">
   </div>
+</div>
+
+<br>
+<img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%">
+<br>
+
+<div class="grid"> 
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/crow.png" loading="lazy" decoding="async" style="width:100%">
   </div>
@@ -25,12 +32,12 @@ layout: grid
 </div>
 
 <br>
-<img src="/assets/illustrations/beach.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/lion_figure.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/orangutan.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/giraffe.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/uroderma.png" loading="lazy" decoding="async" style="width:100%">
@@ -38,19 +45,26 @@ layout: grid
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/humpback.png" loading="lazy" decoding="async" style="width:80%; display:inline-block;">
   </div>
+</div>
+
+<br>
+<img src="/assets/illustrations/thermals.png" loading="lazy" decoding="async" style="width:100%">
+<br>
+
+<div class="grid"> 
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/halloween_crab_01.png" loading="lazy" decoding="async" style="width:80%; display:inline-block;">
+    <img src="/assets/illustrations/white_rhino.png" loading="lazy" decoding="async" style="width:80%; display:inline-block;">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/shark.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/glass frog.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/ibex.png" loading="lazy" decoding="async" style="width:100%">
   </div>
 </div>
 
 <br>
-<img src="/assets/illustrations/lions.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/beach.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 
@@ -63,6 +77,13 @@ layout: grid
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/wildebeest.png" loading="lazy" decoding="async" style="width:100%">
   </div>
+</div>
+
+<br>
+<img src="/assets/illustrations/scuba.png" loading="lazy" decoding="async" style="width:100%">
+<br>
+
+<div class="grid"> 
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/aracari.png" loading="lazy" decoding="async" style="width:100%">
   </div>
@@ -75,7 +96,7 @@ layout: grid
 </div>
 
 <br>
-<img src="/assets/illustrations/scuba.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/cichlid_shells.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <div class="grid"> 

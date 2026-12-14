@@ -15,7 +15,11 @@ layout: grid
 <br>
 
 <br>
-<img src="/assets/illustrations/beach.png" loading="lazy" decoding="async" style="width:100%">
+<img src="/assets/illustrations/congo.png" loading="lazy" decoding="async" style="width:100%">
+<br>
+
+<br>
+<img src="/assets/illustrations/fish_posture.png" loading="lazy" decoding="async" style="width:100%">
 <br>
 
 <br>
@@ -48,7 +52,7 @@ layout: grid
     <img src="/assets/illustrations/giraffe.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
-    <img src="/assets/illustrations/crow.png" loading="lazy" decoding="async" style="width:100%">
+    <img src="/assets/illustrations/blackbird.png" loading="lazy" decoding="async" style="width:100%">
   </div>
   <div class="gallery" style="text-align:center;">
     <img src="/assets/illustrations/humpback.png" loading="lazy" decoding="async" style="width:100%">

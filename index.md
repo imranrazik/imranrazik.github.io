@@ -3,7 +3,7 @@ layout: home
 ---
 # Home
 --- 
-<div style="text-align: center; max-width: 720px; margin: 0 auto; padding: 1.5rem 1rem; font-family: inherit; line-height: 1.65;">
+<div style="text-align: center; max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem; font-family: inherit; line-height: 1.65;">
   <img src="/assets/illustrations/banner.png" alt="Banner" style="width: 75%; max-width: 520px; height: auto; margin-bottom: 2rem;">
 
   <h2 style="font-size: 1.35rem; font-weight: 700; margin: 0 0 1rem; line-height: 1.4;">

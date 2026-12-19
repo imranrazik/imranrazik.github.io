@@ -61,9 +61,9 @@ layout: default
     </iframe>
   </div>
   <div style="padding: 1rem 1.25rem; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Scripted and advised</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Scripted and advised (2025)</div>
     <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem; color: #111;">Are vampire bats dangerous?</div>
-    <div style="font-size: 0.9rem; color: #555;">TED-Ed</div>
+    <div style="font-size: 0.9rem; color: #555; font-style: italic;">TED-Ed</div>
   </div>
 </div>
 

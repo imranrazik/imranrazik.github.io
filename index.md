@@ -9,7 +9,7 @@ layout: home
       Making science accessible &amp; engaging.
     </h2>
     <p style="font-size: 1.05rem; line-height: 1.6; color: #4a4a4a; margin: 0;">
-      Hi! I’m a science communicator, graphic designer, and biologist at the <strong>Max Planck Institute of Animal Behavior</strong>. With a background in research, outreach, and multimedia production, I bring scientific stories to life.
+      Hi! I’m a science communications specialist, multimedia designer, and organismal biologist. I distill intricate scientific content into rich messaging that resonates with diverse audiences.
     </p>
   </div>
 

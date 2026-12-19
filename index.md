@@ -14,7 +14,7 @@ layout: home
   </div>
 
   <div style="flex: 1 1 300px; text-align: center;">
-    <img src="/assets/illustrations/banner_02.png" alt="Bat illustration" style="width: 100%; max-width: 420px; height: auto; display: block; margin: 0 auto;">
+    <img src="/assets/illustrations/banner_02.png" alt="Bat illustration" style="width: 100%; max-width: 350px; height: auto; display: block; margin: 0 auto;">
   </div>
 </div>
 

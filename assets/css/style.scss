@@ -37,3 +37,47 @@
     width: 100%;
     height: 100%;
 }
+
+:root {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #111;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* All headings, page titles, and Minima header title */
+h1, h2, h3, h4, h5, h6,
+.site-title,
+.site-title:visited,
+.post-title,
+.page-heading {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: #111;
+}
+
+h1, .post-title {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+/* Navigation links, dates, and post metadata */
+.site-nav .page-link,
+.post-meta {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}

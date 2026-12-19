@@ -24,7 +24,6 @@ layout: default
   </div>
 </div>
 
-<!-- Video 2: TED-Ed -->
 <div style="background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="position: relative; width: 100%; aspect-ratio: 16/9;">
     <iframe 
@@ -43,7 +42,6 @@ layout: default
   </div>
 </div>
 
-<!-- Video 3: Perez et al. (2025) - Vertical Short (side-by-side on desktop, stacked on mobile) -->
 <div style="display: flex; flex-wrap: wrap; align-items: stretch; background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="flex: 0 0 260px; margin: 0 auto; position: relative; aspect-ratio: 9/16; background: #000;">
     <iframe 
@@ -64,7 +62,26 @@ layout: default
   </div>
 </div>
 
-<!-- Video 4: Iannarilli et al. (2026) - Vertical Short (side-by-side on desktop, stacked on mobile) -->
+<div style="background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
+  <div style="position: relative; width: 100%; aspect-ratio: 16/9;">
+    <iframe 
+      src="https://www.youtube.com/embed/tbt0otbGgS4?si=JkRMreexJzp5xD7Q" 
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+    </iframe>
+  </div>
+  <div style="padding: 1rem 1.25rem; line-height: 1.45;">
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Pashchevskaya et al. (2025) Current Biology</div>
+    <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem;">
+      <a href="https://doi.org/10.1016/j.cub.2025.08.010" target="_blank" style="color: #111; text-decoration: none;">Coalitionary intra-group aggression by wild female bonobos</a>
+    </div>
+  </div>
+</div>
+
 <div style="display: flex; flex-wrap: wrap; align-items: stretch; background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="flex: 0 0 260px; margin: 0 auto; position: relative; aspect-ratio: 9/16; background: #000;">
     <iframe 
@@ -85,7 +102,6 @@ layout: default
   </div>
 </div>
 
-<!-- Video 5: Tomasek et al. (2026) -->
 <div style="background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="position: relative; width: 100%; aspect-ratio: 16/9;">
     <iframe 
@@ -106,7 +122,6 @@ layout: default
   </div>
 </div>
 
-<!-- Video 6: Lisowski et al. (2026) -->
 <div style="background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="position: relative; width: 100%; aspect-ratio: 16/9;">
     <iframe 
@@ -127,7 +142,26 @@ layout: default
   </div>
 </div>
 
-<!-- Video 7: Tomasek, Soller, & Jordan (2025) -->
+<div style="background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
+  <div style="position: relative; width: 100%; aspect-ratio: 16/9;">
+    <iframe 
+      src="https://www.youtube.com/embed/mIockHSehYw?si=WkbmgL1bsOfZUUf9" 
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+    </iframe>
+  </div>
+  <div style="padding: 1rem 1.25rem; line-height: 1.45;">
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Goldshtein et al. (2025) PNAS</div>
+    <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem;">
+      <a href="https://doi.org/10.1073/pnas.2407810122" target="_blank" style="color: #111; text-decoration: none;">Onboard recordings reveal how bats maneuver under severe acoustic interference</a>
+    </div>
+  </div>
+</div>
+
 <div style="background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="position: relative; width: 100%; aspect-ratio: 16/9;">
     <iframe 

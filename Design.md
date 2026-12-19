@@ -21,7 +21,7 @@ layout: grid
 <img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width:100%; margin-bottom: 2rem;">
 
 <!-- Section 2 -->
-<div style="text-align: center; margin: 4.5rem 0 2rem;">
+<div style="text-align: center; margin: 4.5rem 0 1rem;">
   <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: #777; margin-bottom: 0.35rem;">Gallery</div>
   <h2 style="font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 0.75rem; color: #111;">Wildlife Vector Illustrations</h2>
   <div style="width: 48px; height: 2px; background: #111; margin: 0 auto;"></div>

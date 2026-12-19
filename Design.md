@@ -25,9 +25,6 @@ layout: grid
   <div class="gallery" style="text-align: center;">
     <img src="/assets/illustrations/snapshot.png" loading="lazy" decoding="async" style="width: 100%; display: block;">
   </div>
-  <div class="gallery" style="text-align: center;">
-    <img src="/assets/illustrations/werkzeuge.png" loading="lazy" decoding="async" style="width: 100%; display: block;">
-  </div>
 </div>
 
 <!-- Section 2 -->

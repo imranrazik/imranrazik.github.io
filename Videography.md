@@ -17,11 +17,10 @@ layout: default
     </iframe>
   </div>
   <div style="padding: 1rem 1.25rem; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Tomasek et al. (2026)</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Tomasek et al. (2026) PNAS</div>
     <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem;">
       <a href="https://doi.org/10.1073/pnas.2620602123" target="_blank" style="color: #111; text-decoration: none;">Decision rules diverge between sympatric Featherfin cichlids despite shared preferences, ecology, and evolutionary history</a>
     </div>
-    <div style="font-size: 0.9rem; color: #555; font-style: italic;">PNAS</div>
   </div>
 </div>
 
@@ -39,11 +38,10 @@ layout: default
     </iframe>
   </div>
   <div style="padding: 1rem 1.25rem; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Lisowski et al. (2026)</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Lisowski et al. (2026) Science</div>
     <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem;">
       <a href="https://www.science.org/doi/10.1126/science.ady2486" target="_blank" style="color: #111; text-decoration: none;">Homing pigeon navigation relies on superparamagnetic macrophages under overcast conditions</a>
     </div>
-    <div style="font-size: 0.9rem; color: #555; font-style: italic;">Science</div>
   </div>
 </div>
 
@@ -61,9 +59,8 @@ layout: default
     </iframe>
   </div>
   <div style="padding: 1rem 1.25rem; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Scripted and advised (2025)</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Scripted and advised (2025) TED-Ed</div>
     <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem; color: #111;">Are vampire bats dangerous?</div>
-    <div style="font-size: 0.9rem; color: #555; font-style: italic;">TED-Ed</div>
   </div>
 </div>
 
@@ -81,11 +78,10 @@ layout: default
     </iframe>
   </div>
   <div style="flex: 1 1 260px; padding: 1.25rem 1.5rem; display: flex; flex-direction: column; justify-content: center; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.35rem;">Produced &amp; edited for Perez et al. (2025)</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.35rem;">Produced &amp; edited for Perez et al. (2025) Current Biology</div>
     <div style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.3rem;">
       <a href="https://www.cell.com/current-biology/fulltext/S0960-9822(25)00601-3" target="_blank" style="color: #111; text-decoration: none;">Towering behavior and collective dispersal in Caenorhabditis nematodes</a>
     </div>
-    <div style="font-size: 0.92rem; color: #555; font-style: italic;">Current Biology</div>
   </div>
 </div>
 
@@ -103,11 +99,10 @@ layout: default
     </iframe>
   </div>
   <div style="padding: 1rem 1.25rem; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Goldsborough et al. (2025)</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Goldsborough et al. (2025) Current Biology</div>
     <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem;">
       <a href="https://www.cell.com/current-biology/fulltext/S0960-9822%2825%2900372-0" target="_blank" style="color: #111; text-decoration: none;">Rise and spread of a social tradition of interspecies abduction</a>
     </div>
-    <div style="font-size: 0.9rem; color: #555; font-style: italic;">Current Biology</div>
   </div>
 </div>
 
@@ -125,10 +120,9 @@ layout: default
     </iframe>
   </div>
   <div style="padding: 1rem 1.25rem; line-height: 1.45;">
-    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Tomasek, Soller, &amp; Jordan (2025)</div>
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666; margin-bottom: 0.25rem;">Produced &amp; edited for Tomasek, Soller, &amp; Jordan (2025) Current Biology</div>
     <div style="font-size: 1.02rem; font-weight: 600; margin-bottom: 0.2rem;">
       <a href="http://doi.org/10.1098/rsbl.2024.0558" target="_blank" style="color: #111; text-decoration: none;">Wild fish use visual cues to recognize individual divers</a>
     </div>
-    <div style="font-size: 0.9rem; color: #555; font-style: italic;">Current Biology</div>
   </div>
 </div>

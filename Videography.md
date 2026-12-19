@@ -68,7 +68,7 @@ layout: default
 <div style="display: flex; flex-wrap: wrap; align-items: stretch; background: #f6f6f6; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; margin-bottom: 2.25rem;">
   <div style="flex: 0 0 260px; margin: 0 auto; position: relative; aspect-ratio: 9/16; background: #000;">
     <iframe 
-      src="https://youtube.com/shorts/jCoDN7jXO4Q?si=sfG_VRu9vhLKoP2m" 
+      src="https://youtube.com/embed/jCoDN7jXO4Q?si=sfG_VRu9vhLKoP2m" 
       title="YouTube Shorts video player"
       frameborder="0"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

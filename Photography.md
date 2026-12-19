@@ -10,9 +10,9 @@ permalink: /photography/
     <img src="/assets/photos/chiroptology/01_IMG_2563.webp" loading="lazy" decoding="async" alt="Bat biology in the neotropics">
     <div class="album-header">
       <div class="album-meta">
-        <span class="album-kicker">Fieldwork · Neotropics</span>
+        <span class="album-kicker">Fieldwork · Panama</span>
         <span class="album-title">Bat biology in the neotropics</span>
-        <span class="album-count">15 Photos</span>
+        <span class="album-count">2022-2024</span>
       </div>
     </div>
   </a>
@@ -23,7 +23,7 @@ permalink: /photography/
       <div class="album-meta">
         <span class="album-kicker">Fieldwork · Corsica</span>
         <span class="album-title">Marine biology in the Mediterranean</span>
-        <span class="album-count">27 Photos</span>
+        <span class="album-count">2026</span>
       </div>
     </div>
   </a>
@@ -34,7 +34,7 @@ permalink: /photography/
       <div class="album-meta">
         <span class="album-kicker">Travel · Italy</span>
         <span class="album-title">Climbing in the Italian Alps</span>
-        <span class="album-count">12 Photos</span>
+        <span class="album-count">2025</span>
       </div>
     </div>
   </a>

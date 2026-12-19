@@ -10,7 +10,7 @@ layout: default
     </p>
   </div>
 
-  <div style="flex: 0 0 240px; margin: 0 auto; padding: 1rem;"">
+  <div style="flex: 0 0 240px; margin: 0 auto; padding: 1rem;">
     <img src="assets/photos/IMG_3776.webp" loading="lazy" decoding="async" alt="Imran Razik" style="width: 240px; height: 240px; object-fit: cover; border-radius: 50%; display: block;">
   </div>
 </div>

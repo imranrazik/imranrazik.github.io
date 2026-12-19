@@ -11,13 +11,6 @@
       gap: 20px;
       padding: 20px;
     }
-    
-    .album-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 20px;
-      padding: 20px;
-    }
 
     .gallery img {
       width: 100%;
@@ -34,9 +27,16 @@
       transform: scale(1.05);
     }
 
+    .album-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 32px;
+      padding: 20px;
+    }
+
     .album-card {
       text-decoration: none;
-      color: inherit;
+      color: #111;
       display: block;
     }
 
@@ -45,18 +45,56 @@
       aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
-      border-radius: 6px;
-      transition: transform 0.3s ease;
+      border-radius: 4px;
     }
 
-    .album-card:hover img {
-      transform: scale(1.03);
+    .album-header {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #111;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .album-index {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #666;
+      padding-top: 2px;
+    }
+
+    .album-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      text-align: left;
+    }
+
+    .album-kicker {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #666;
     }
 
     .album-title {
-      text-align: center;
-      margin-top: 10px;
-      font-weight: bold;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: #111;
+    }
+
+    .album-count {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.75rem;
+      color: #777;
+      margin-top: 2px;
     }
 
     /* Back link on individual gallery pages */

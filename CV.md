@@ -12,7 +12,6 @@ title: CV & Resume
       role="tab"
       aria-selected="true"
       data-doc="cv">
-      <span class="doc-index">01</span>
       <span class="doc-meta">
         <span class="doc-label">Full Academic</span>
         <span class="doc-title">Curriculum Vitae</span>
@@ -25,7 +24,6 @@ title: CV & Resume
       role="tab"
       aria-selected="false"
       data-doc="resume">
-      <span class="doc-index">02</span>
       <span class="doc-meta">
         <span class="doc-label">Concise Overview</span>
         <span class="doc-title">Resume</span>

@@ -132,6 +132,43 @@
   }
 }
 
+.doc-mobile-fallback {
+  display: none;
+  padding: 40px 24px;
+  text-align: center;
+  background: #fff;
+  color: #555;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+}
+
+.doc-mobile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 260px;
+  margin: 20px auto 0;
+}
+
+.doc-btn-primary,
+.doc-btn-secondary {
+  display: block;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.doc-btn-primary { background: #111; color: #fff; }
+.doc-btn-secondary { background: #f8f8f8; color: #111; border: 1px solid #e5e5e5; }
+
+@media (max-width: 768px) {
+  .doc-frame-wrap { display: none; }
+  .doc-mobile-fallback { display: block; }
+}
+
 .iframe-container {
   overflow: hidden;
   width: 100%;

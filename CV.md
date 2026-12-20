@@ -2,7 +2,7 @@
 layout: default
 title: CV & Resume
 ---
-# Curriculum Vitae
+# CV and Resume
 
 <div class="doc-viewer">
   <!-- Swiss-style Tab Bar -->

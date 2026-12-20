@@ -9,7 +9,7 @@ layout: home
       Making science accessible &amp; engaging.
     </h2>
     <p style="font-size: 1.05rem; line-height: 1.6; color: #4a4a4a; margin: 0;">
-      Hi! I’m a science communications specialist, multimedia designer, and organismal biologist. I distill complex scientific content into rich messaging that resonates with diverse audiences.
+      Hi! I’m a science communications specialist, multimedia designer, and organismal biologist. I distill complex scientific content into written and visual messaging that resonates with diverse audiences.
     </p>
   </div>
 

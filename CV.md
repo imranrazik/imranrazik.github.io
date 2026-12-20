@@ -36,7 +36,6 @@ title: CV & Resume
   </div>
 
   <div class="doc-mobile-fallback">
-    <p>Inline PDF previews are not supported on most mobile browsers.</p>
     <div class="doc-mobile-actions">
       <a id="doc-mobile-open" class="doc-btn-primary" href="/assets/docs/Razik_CV.pdf" target="_blank" rel="noopener">Open PDF ↗</a>
       <a id="doc-mobile-download" class="doc-btn-secondary" href="/assets/docs/Razik_CV.pdf" download="Razik_CV.pdf">Download PDF ↓</a>

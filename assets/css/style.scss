@@ -12,48 +12,49 @@
 
 .doc-viewer {
   margin-top: 24px;
-  border: 1px solid #111;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f8f8f8;
 }
 
 .doc-tabs {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  border-bottom: 1px solid #111;
+  border-bottom: 1px solid #e5e5e5;
+  background: #f8f8f8;
 }
 
 .doc-tab {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
-  padding: 16px 20px;
-  background: #fff;
-  color: #111;
+  padding: 18px 22px;
+  background: #f8f8f8;
+  color: #555;
   border: none;
   text-align: left;
   cursor: pointer;
   font-family: var(--font-sans);
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .doc-tab + .doc-tab {
-  border-left: 1px solid #111;
+  border-left: 1px solid #e5e5e5;
+}
+
+.doc-tab:hover {
+  background: #efefef;
 }
 
 .doc-tab.active {
-  background: #111;
-  color: #fff;
-}
-
-.doc-index {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  opacity: 0.7;
-  padding-top: 2px;
+  background: #fff;
+  color: #111;
 }
 
 .doc-meta {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
 }
 
 .doc-label {
@@ -61,20 +62,20 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  opacity: 0.7;
+  color: #777;
 }
 
 .doc-title {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 700;
   letter-spacing: -0.02em;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .doc-pages {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  opacity: 0.7;
+  color: #777;
   margin-top: 2px;
 }
 
@@ -84,12 +85,12 @@
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  padding: 10px 20px;
-  border-bottom: 1px solid #111;
+  padding: 10px 22px;
+  border-bottom: 1px solid #e5e5e5;
   background: #f8f8f8;
   font-family: var(--font-mono);
   font-size: 0.78rem;
-  color: #444;
+  color: #666;
 }
 
 .doc-actions {
@@ -127,7 +128,7 @@
 
   .doc-tab + .doc-tab {
     border-left: none;
-    border-top: 1px solid #111;
+    border-top: 1px solid #e5e5e5;
   }
 }
 
